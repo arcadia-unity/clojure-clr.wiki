@@ -1,0 +1,1 @@
+This is Arcadia's fork of the ClojureCLR compiler. It serves as a staging ground for fixes we push upstream and hosts patches and optimizations specific to the Arcadia project in the [`unity`](https://github.com/arcadia-unity/clojure-clr/tree/unity) branch.
