@@ -4,7 +4,7 @@ Arcadia's version of the ClojureCLR compiler incorporates an important optimizat
 
 Clojure is a live dynamic language _and_ a compiled language, permitting its runtime speed to be much faster than an interpreted language. Compiling from source can be a relatively slow process however – as much as 30 seconds for the entire Clojure and Arcadia codebase. Clojure solves this by supporting ahead of time (AOT) compilation, which pre-compiles Clojure source into CIL bytecode stored in a DLL file on disk.
 
-AOT greatly reduces load times by eliminating the compilation step. Even with AOT, however, users have reported load times of as much as 9 seconds due to certain inefficiencies in the namespace initialization procedure. The problem is exacerbated in Unity, where the virtual machine is reset every time the user plays their game or edits a C# file, triggering the startup procedure on multiple occasions during a single development session. 
+AOT greatly reduces load times by eliminating the compilation step. Even with AOT, however, users have reported load times of as much as 9 seconds due to certain inefficiencies in the namespace initialization procedure. The problem is exacerbated in Unity, where the virtual machine is reset every time the user plays their game or edits a C# file, triggering the startup procedure multiple times during a single development session. 
 
 The optimizations described here eliminate these inefficiencies. They reduce our total startup time, including the overhead of starting Unity, by about a factor of three, going from 9s to 3s on a 2017 Razer Blade laptop with a 2.8Ghz Core i7 CPU.
 
