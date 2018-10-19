@@ -1,4 +1,4 @@
-Arcadia's version of the ClojureCLR compiler incorporates an important optimization for loading namespaces fast. This article describes the rationale for and implementation of that optimization.
+Arcadia's version of the ClojureCLR compiler incorporates important optimizations for loading namespaces fast. This article describes the rationale for and implementation of these optimizations.
 
 ## Background
 
