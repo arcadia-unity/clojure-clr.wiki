@@ -61,10 +61,19 @@ Listening on http://localhost:2718/
 ```
 
 ### Deploying into Arcadia
-Updating Arcadia's Clojure installation involves two things:
+Updating Arcadia's Clojure installation involves a few things:
 
-1. Replace all the `*.dll` files in Arcadia's `Infrastructure` folder with the `*.dll` files from the compiler's `bin/4.0/Release`
-2. Replace Arcadia's `Source/clojure` folder with the compiler's `bin/4.0/Release/clojure` folder
+1. Replace all the `*clj.dll` files in Arcadia's `Infrastructure` folder with the `*.clj.dll` files from the compiler's `bin/4.0/Release`
+2. Replace all the `Microsoft*.dll` files in Arcadia's `Infrastructure` folder with the `Microsoft*.dll` files from the compiler's `bin/4.0/Release`
+3. Replace all the `Clojure.dll` files in Arcadia's `Infrastructure` folder with the `Clojure.dll` files from the compiler's `bin/4.0/Release`
+4. Replace Arcadia's `Source/clojure` folder with the compiler's `bin/4.0/Release/clojure` folder
+
+The unity branch has a `deploy` script that automates this. It expects a single argument, the path to the Arcadia repository to deploy to (i.e. the `Arcadia` folder under `Assets` in a Unity project).
+
+```
+$ ./deploy.sh /path/to/arcadia
+deployed to /path/to/arcadia
+```
 
 ### Committing 
 Once a change is confirmed working and ready to be finalized, it must be committed into both the Compiler and Arcadia repositories.
