@@ -63,7 +63,7 @@ Listening on http://localhost:2718/
 ### Deploying into Arcadia
 Updating Arcadia's Clojure installation involves two things:
 
-1. Replace all the `*.dll` files in Arcadia's `Infrastructure` filder with the files from the compiler's `bin/4.0/Release`
+1. Replace all the `*.dll` files in Arcadia's `Infrastructure` folder with the `*.dll` files from the compiler's `bin/4.0/Release`
 2. Replace Arcadia's `Source/clojure` folder with the compiler's `bin/4.0/Release/clojure` folder
 
 ### Committing 
