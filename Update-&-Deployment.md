@@ -94,6 +94,8 @@ Because of the circular dependency between the language and the `spec` library, 
 
 To update `spec`
 
-1. Commit changes to the appropriate canonical `spec` repository on the `master` branch
-2. Rebuild and redeploy the compiler as needed
-3. Make sure not to commit spec sources to the compiler source tree
+1. Commit and push changes to the appropriate canonical `spec` repository on the `master` branch
+2. Run `git submodule update` in the compiler repository to pull in your changes
+3. Commit the updated submodules in the compiler repository
+4. Rebuild and redeploy the compiler as above
+5. Make sure not to commit spec sources to the compiler source tree
