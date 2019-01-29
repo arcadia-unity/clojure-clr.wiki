@@ -14,7 +14,7 @@ $ git checkout unity
 ### Building
 After making changes to the C# implementation of the compiler or the Clojure source, you will have to rebuild the compiler. The ClojureCLR compiler is a network of interrelated C# projects that do not build correctly for Unity by default, so trying to build from e.g. your IDE will not work. The `unity` branch of our fork maintains a [Makefile](https://github.com/arcadia-unity/clojure-clr/blob/unity/Makefile) as a replacement.
 
-You will need internet access to clone and merge the `clojure.spec` repositories. They are pulled from [arcadia-unity/clr.spec.alpha](https://github.com/arcadia-unity/clr.spec.alpha) and [arcadia-unity/clr.core.specs.alpha](https://github.com/arcadia-unity/clr.core.specs.alpha).
+You will need internet access the `clojure.spec` submodules. They are pulled from the `master` branches of [arcadia-unity/clr.spec.alpha](https://github.com/arcadia-unity/clr.spec.alpha) and [arcadia-unity/clr.core.specs.alpha](https://github.com/arcadia-unity/clr.core.specs.alpha). The Makefile handles this automatically and no additional action is required.
 
 The default target of the Makefile will build the whole compiler
 
@@ -96,3 +96,4 @@ To update `spec`
 
 1. Commit changes to the appropriate canonical `spec` repository on the `master` branch
 2. Rebuild and redeploy the compiler as needed
+3. Make sure not to commit spec sources to the compiler source tree
